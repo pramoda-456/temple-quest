@@ -1,0 +1,39 @@
+{
+  "badges": [
+    {
+      "id": 1,
+      "name": "First Steps",
+      "description": "Complete your first check-in",
+      "requiredCheckIns": 1,
+      "icon": "🌟"
+    },
+    {
+      "id": 2,
+      "name": "Temple Explorer",
+      "description": "Check in at 5 different temples",
+      "requiredCheckIns": 5,
+      "icon": "🗺️"
+    },
+    {
+      "id": 3,
+      "name": "Spiritual Adventurer",
+      "description": "Check in at 10 temples",
+      "requiredCheckIns": 10,
+      "icon": "🏆"
+    },
+    {
+      "id": 4,
+      "name": "Sacred Seeker",
+      "description": "Check in at 20 temples",
+      "requiredCheckIns": 20,
+      "icon": "🔥"
+    },
+    {
+      "id": 5,
+      "name": "Master Pilgrim",
+      "description": "Check in at 50 temples",
+      "requiredCheckIns": 50,
+      "icon": "👑"
+    }
+  ]
+}

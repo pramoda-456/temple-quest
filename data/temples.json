@@ -1,0 +1,100 @@
+{
+  "temples": [
+    {
+      "id": 1,
+      "name": "Sri Veerabhadreshwara Temple",
+      "city": "Bangalore",
+      "latitude": 12.9716,
+      "longitude": 77.5946,
+      "image": "/placeholder.svg?height=300&width=300",
+      "description": "A magnificent 16th-century temple dedicated to Veerabhadra, the fierce form of Shiva.",
+      "features": {
+        "dresscode": true,
+        "coconutcracking": true,
+        "pradaksihna": true
+      },
+      "rating": 4.5,
+      "reviews": 328
+    },
+    {
+      "id": 2,
+      "name": "Banashankari Temple",
+      "city": "Bangalore",
+      "latitude": 12.9352,
+      "longitude": 77.6245,
+      "image": "/placeholder.svg?height=300&width=300",
+      "description": "A serene temple dedicated to Goddess Banashankari with beautiful gardens.",
+      "features": {
+        "dresscode": true,
+        "coconutcracking": false,
+        "pradaksihna": true
+      },
+      "rating": 4.3,
+      "reviews": 215
+    },
+    {
+      "id": 3,
+      "name": "Kempegowda Temple",
+      "city": "Bangalore",
+      "latitude": 12.9789,
+      "longitude": 77.5941,
+      "image": "/placeholder.svg?height=300&width=300",
+      "description": "A historic temple in the heart of Bangalore dedicated to Kempegowda.",
+      "features": {
+        "dresscode": true,
+        "coconutcracking": true,
+        "pradaksihna": false
+      },
+      "rating": 4.1,
+      "reviews": 156
+    },
+    {
+      "id": 4,
+      "name": "Ranganathaswamy Temple",
+      "city": "Bangalore",
+      "latitude": 13.0064,
+      "longitude": 77.5701,
+      "image": "/placeholder.svg?height=300&width=300",
+      "description": "A beautiful temple with intricate stone carvings and peaceful ambiance.",
+      "features": {
+        "dresscode": true,
+        "coconutcracking": true,
+        "pradaksihna": true
+      },
+      "rating": 4.6,
+      "reviews": 402
+    },
+    {
+      "id": 5,
+      "name": "Sri Chamarajeshwara Temple",
+      "city": "Bangalore",
+      "latitude": 12.9561,
+      "longitude": 77.6298,
+      "image": "/placeholder.svg?height=300&width=300",
+      "description": "A peaceful Shiva temple with traditional rituals and spiritual atmosphere.",
+      "features": {
+        "dresscode": false,
+        "coconutcracking": true,
+        "pradaksihna": true
+      },
+      "rating": 4.2,
+      "reviews": 189
+    },
+    {
+      "id": 6,
+      "name": "Kapali Temple",
+      "city": "Bangalore",
+      "latitude": 12.9345,
+      "longitude": 77.6401,
+      "image": "/placeholder.svg?height=300&width=300",
+      "description": "An ancient temple with fascinating history and active spiritual practices.",
+      "features": {
+        "dresscode": true,
+        "coconutcracking": false,
+        "pradaksihna": true
+      },
+      "rating": 4.4,
+      "reviews": 267
+    }
+  ]
+}

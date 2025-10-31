@@ -1,0 +1,49 @@
+{
+  "questions": [
+    {
+      "id": 1,
+      "question": "Do you prefer temples with strict dress codes?",
+      "feature": "dresscode",
+      "options": [
+        {
+          "text": "Yes, I respect traditional dress codes",
+          "value": true
+        },
+        {
+          "text": "No preference",
+          "value": false
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "question": "Are you interested in temples where coconut cracking rituals are performed?",
+      "feature": "coconutcracking",
+      "options": [
+        {
+          "text": "Yes, I'd like to witness this ritual",
+          "value": true
+        },
+        {
+          "text": "No preference",
+          "value": false
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "question": "Do you want to experience Pradaksihna (circumambulation)?",
+      "feature": "pradaksihna",
+      "options": [
+        {
+          "text": "Yes, I'd like to perform this ritual",
+          "value": true
+        },
+        {
+          "text": "No preference",
+          "value": false
+        }
+      ]
+    }
+  ]
+}
